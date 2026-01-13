@@ -1,3 +1,3 @@
-My first project on the odin project!
+Simple HTML project from the odin project curriculum
 Recipe book-
 Skills displayed are html, links and images, lists etc
